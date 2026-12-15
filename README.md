@@ -35,7 +35,7 @@ I’m an ECE student at DTU. I studied C programming in my first semester and st
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/html5/E34F26?size=42" width="42" height="42" alt="HTML5" title="HTML5">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css3/1572B6?size=42" width="42" height="42" alt="CSS3" title="CSS3">
+  <img src="https://cdn.simpleicons.org/css/1572B6?size=42" width="42" height="42" alt="CSS3" title="CSS3">
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E?size=42" width="42" height="42" alt="JavaScript" title="JavaScript">
   &nbsp;&nbsp;
