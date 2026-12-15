@@ -30,21 +30,28 @@ I’m an ECE student at DTU. I studied C programming in my first semester and st
 
 ## Tech stack
 
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+<p align="center">
+  <img src="https://cdn.simpleicons.org/c/A8B9CC?size=42" width="42" height="42" alt="C" title="C">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/E34F26?size=42" width="42" height="42" alt="HTML5" title="HTML5">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css3/1572B6?size=42" width="42" height="42" alt="CSS3" title="CSS3">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E?size=42" width="42" height="42" alt="JavaScript" title="JavaScript">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032?size=42" width="42" height="42" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/FFFFFF?size=42" width="42" height="42" alt="GitHub" title="GitHub">
+</p>
 
 ## Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nitin-sonkar-023385441/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="48" height="48" alt="LinkedIn">
+    <img src="assets/linkedin-icon.svg" width="48" height="48" alt="LinkedIn" title="LinkedIn" style="display:block">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:nitin200825@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="48" height="36" alt="Gmail">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="48" height="36" alt="Gmail" title="Gmail" style="display:block">
   </a>
 </p>
