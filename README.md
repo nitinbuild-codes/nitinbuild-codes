@@ -39,5 +39,11 @@ I’m an ECE student at DTU. I studied C programming in my first semester and st
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/nitin-sonkar-023385441/)
-- [Email](mailto:nitin200825@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/nitin-sonkar-023385441/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+  </a>
+  <a href="mailto:nitin200825@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Nitin">
+  </a>
+</p>
