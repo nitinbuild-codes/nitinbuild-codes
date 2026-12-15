@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Nitin Sonkar, ECE student at DTU</title>
+  <desc id="desc">A purple pixel-art night sky with a campus-inspired skyline and a focus on web development and automation.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#100d1c"/>
+      <stop offset=".52" stop-color="#211336"/>
+      <stop offset="1" stop-color="#3b1e56"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d77cff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#d77cff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#sky)"/>
+  <rect x="24" y="24" width="1152" height="272" rx="12" fill="none" stroke="#b967e5" stroke-opacity=".45"/>
+  <ellipse cx="635" cy="225" rx="430" ry="120" fill="url(#glow)"/>
+  <g fill="#f3d7ff" opacity=".82">
+    <rect x="88" y="72" width="4" height="4"/><rect x="154" y="117" width="3" height="3"/>
+    <rect x="266" y="63" width="4" height="4"/><rect x="358" y="101" width="3" height="3"/>
+    <rect x="470" y="55" width="4" height="4"/><rect x="754" y="67" width="3" height="3"/>
+    <rect x="860" y="111" width="4" height="4"/><rect x="1004" y="61" width="3" height="3"/>
+    <rect x="1093" y="99" width="4" height="4"/><rect x="932" y="48" width="3" height="3"/>
+  </g>
+  <g fill="#8b4fac" opacity=".65">
+    <path d="M24 268h72v-24h32v-18h28v42h54v-30h24v-34h28v64h54v-20h28v-46h28v66h48v-28h26v-38h30v66h42v-22h34v-34h32v56h46v-34h28v-24h26v58h54v-18h26v-40h28v58h48v-24h28v-34h30v58h54v-42h30v42h54v52H24z"/>
+  </g>
+  <g fill="#261437">
+    <path d="M24 286h60v-22h30v22h68v-38h28v38h72v-28h32v28h70v-44h28v44h76v-27h26v27h73v-40h30v40h74v-24h28v24h79v-41h30v41h72v-31h32v31h60v34H24z"/>
+  </g>
+  <g fill="#e5a7ff" opacity=".82">
+    <rect x="120" y="270" width="5" height="8"/><rect x="261" y="263" width="5" height="8"/>
+    <rect x="394" y="251" width="5" height="8"/><rect x="549" y="266" width="5" height="8"/>
+    <rect x="689" y="258" width="5" height="8"/><rect x="824" y="271" width="5" height="8"/>
+    <rect x="970" y="256" width="5" height="8"/><rect x="1080" y="267" width="5" height="8"/>
+  </g>
+  <g text-anchor="middle" font-family="Consolas, 'Courier New', monospace">
+    <text x="600" y="131" fill="#f7edff" font-size="18" letter-spacing="5">ECE STUDENT · DTU</text>
+    <text x="600" y="184" fill="#ffffff" font-size="40" font-weight="700" letter-spacing="2">NITIN SONKAR</text>
+    <text x="600" y="218" fill="#ddb0f4" font-size="17" letter-spacing="2">WEB DEVELOPMENT  /  AUTOMATION</text>
+  </g>
+</svg>
